@@ -1,0 +1,76 @@
+/* ===== VARIABLES CSS: cambias un color aquí y se actualiza en toda la página ===== */
+:root {
+  --azul-oscuro: #12263a;
+  --azul-medio: #1f4e79;
+  --acento: #f2a541;
+  --fondo: #f5f7fa;
+  --texto: #1b2733;
+}
+
+body {
+  background-color: var(--fondo);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ===== Navegación ===== */
+.barra { background-color: var(--azul-oscuro); }
+
+/* ===== Encabezado principal ===== */
+.hero {
+  background: linear-gradient(135deg, var(--azul-oscuro), var(--azul-medio));
+  color: #fff;
+  padding: 5rem 0;
+}
+
+/* Botón personalizado: sobrescribe el color de Bootstrap */
+.btn-acento {
+  background-color: var(--acento);
+  border-color: var(--acento);
+  color: #1b1b1b;
+  font-weight: 600;
+}
+.btn-acento:hover,
+.btn-acento:focus-visible {
+  background-color: #e09326;
+  border-color: #e09326;
+  color: #1b1b1b;
+}
+
+/* ===== Secciones ===== */
+.seccion { padding: 3rem 0 1rem; }
+
+/* ===== Tarjetas ===== */
+.tarjeta {
+  border: 0;
+  border-left: 5px solid var(--acento);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Cajas donde JavaScript escribe ===== */
+.caja-salida {
+  background-color: #fff;
+  border: 1px solid #d5dde6;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.95rem;
+  min-height: 6rem;
+  overflow-wrap: anywhere; /* evita que el texto largo se salga en móvil */
+}
+.caja-salida p { margin: 0 0 0.35rem; }
+
+/* ===== Pie de página ===== */
+.pie {
+  background-color: var(--azul-oscuro);
+  color: #cfd8e3;
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+}
+
+/* ===== Media query: ajustes para pantallas pequeñas (celulares) ===== */
+@media (max-width: 576px) {
+  .hero { padding: 3rem 0; }
+  .hero h1 { font-size: 1.9rem; }
+}
+.btn { border-radius: 0; }

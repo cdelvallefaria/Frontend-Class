@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Codificación y adaptación a pantallas móviles (clave para que sea responsiva) -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laboratorio: Bootstrap, CSS y JavaScript</title>
+
+  <!-- 1) Bootstrap desde CDN (internet). Va ANTES de tu CSS para que puedas sobrescribirlo -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- 2) Tu CSS personalizado -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN: se colapsa en un botón "hamburguesa" en móviles -->
+  <nav class="navbar navbar-expand-md navbar-dark barra">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">Lab Web</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#conceptos">Conceptos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resultados">Resultados JS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#practica">Práctica</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ENCABEZADO PRINCIPAL -->
+  <header id="inicio" class="hero">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Mi primera página responsiva</h1>
+      <p class="lead col-lg-7">
+        Construida con Bootstrap y CSS, y conectada a un archivo JavaScript externo.
+      </p>
+      <a href="#practica" class="btn btn-acento btn-lg">Probar la práctica</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- TARJETAS: 1 columna en móvil, 2 en tablet, 3 en computadora -->
+    <section id="conceptos" class="seccion">
+      <h2 class="mb-4">Lo que practico en este laboratorio</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card tarjeta h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Variables</h3>
+              <p class="card-text">Con <code>let</code> y <code>const</code> guardo datos en la memoria para usarlos después.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card tarjeta h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Salida de datos</h3>
+              <p class="card-text">Muestro información con <code>console.log()</code>, <code>alert()</code> y escribiendo dentro de la página.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-12 col-lg-4">
+          <div class="card tarjeta h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Tipos de datos</h3>
+              <p class="card-text">Texto (string), números, verdadero/falso (boolean), arreglos, objetos, null y undefined.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AQUÍ JavaScript ESCRIBE LOS RESULTADOS (los <div> están vacíos a propósito) -->
+    <section id="resultados" class="seccion">
+      <h2 class="mb-4">Resultados de mi JavaScript</h2>
+      <div class="row g-4">
+        <div class="col-12 col-lg-6">
+          <h3 class="h5">Variables y operaciones</h3>
+          <div id="salida-variables" class="caja-salida"></div>
+        </div>
+        <div class="col-12 col-lg-6">
+          <h3 class="h5">Tipos de datos (con <code>typeof</code>)</h3>
+          <div id="salida-tipos" class="caja-salida"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRÁCTICA INTERACTIVA: experimentar con valores distintos -->
+    <section id="practica" class="seccion">
+      <h2 class="mb-4">Experimenta con valores</h2>
+      <div class="row g-3 align-items-end">
+        <div class="col-12 col-md-4">
+          <label for="num1" class="form-label">Número 1</label>
+          <input type="number" id="num1" class="form-control" value="10">
+        </div>
+        <div class="col-12 col-md-4">
+          <label for="num2" class="form-label">Número 2</label>
+          <input type="number" id="num2" class="form-control" value="3">
+        </div>
+        <div class="col-12 col-md-4 d-grid">
+          <button id="btn-calcular" class="btn btn-acento">Calcular</button>
+        </div>
+      </div>
+      <div id="salida-practica" class="caja-salida mt-3" aria-live="polite">
+        Escribe dos números y presiona «Calcular».
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="container">
+      <small>Laboratorio de Desarrollo Web · Bootstrap, CSS y JavaScript</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (necesario para el menú hamburguesa) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- TU JavaScript externo. Va al FINAL para que el HTML ya exista cuando el código lo busque -->
+  <script src="script.js"></script>
+</body>
+</html>
