@@ -1,0 +1,44 @@
+/* Paleta del restaurante */
+:root {
+  --rojo: #7a1f1f;
+  --naranja: #e67e22;
+  --crema: #fff6e8;
+  --oscuro: #2b1a12;
+}
+body { font-family: 'Poppins', sans-serif; color: var(--oscuro); padding-top: 56px; }
+h1, h2, h3, .navbar-brand { font-family: 'Playfair Display', serif; }
+
+/* Barra de navegación */
+.barra { background-color: var(--rojo); }
+.barra .nav-link.active { color: var(--naranja); font-weight: 500; }
+.barra .nav-link:hover { color: var(--naranja); }
+
+/* Encabezado con imagen de fondo */
+.hero {
+  min-height: 90vh;
+  margin-top: -56px;
+  background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url('../img/hero.jpg') center/cover no-repeat;
+}
+.cabecera-int {
+  padding: 4rem 0;
+  background: linear-gradient(rgba(122,31,31,.85), rgba(122,31,31,.85)), url('../img/hero.jpg') center/cover;
+}
+
+/* Títulos, botones y fondos */
+.titulo { color: var(--rojo); margin-bottom: 1rem; }
+.bg-crema { background-color: var(--crema); }
+.btn-acento { background-color: var(--naranja); border-color: var(--naranja); color: #fff; }
+.btn-acento:hover { background-color: var(--rojo); border-color: var(--rojo); color: #fff; }
+
+/* Tarjetas */
+.tarjeta { transition: transform .2s, box-shadow .2s; }
+.tarjeta:hover { transform: translateY(-6px); box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.2) !important; }
+.precio { font-weight: 500; color: var(--rojo); font-size: 1.2rem; }
+
+/* Pie de página */
+.pie { background-color: var(--oscuro); color: #ddd; }
+
+/* Ajustes para móvil */
+@media (max-width: 576px) {
+  .hero h1 { font-size: 2.5rem; }
+}
