@@ -1,0 +1,205 @@
+/* ===== Variables de color y tipografía ===== */
+:root {
+  --pared: #e9ebee;
+  --tinta: #14213d;
+  --verde: #1f3d36;
+  --oro: #b8892f;
+  --oro-claro: #d8b25c;
+  --blanco: #ffffff;
+}
+
+/* ===== SELECTORES DE ELEMENTO ===== */
+body {
+  font-family: "Work Sans", system-ui, sans-serif;
+  color: var(--tinta);
+  background: var(--pared);
+  line-height: 1.65;
+}
+
+h1, h2, h3 {
+  font-family: "Fraunces", Georgia, serif;
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  margin-bottom: .5rem;
+}
+
+a { text-decoration: none; }
+
+/* ===== SELECTORES DE ID ===== */
+#barra {
+  background: var(--tinta);
+  border-bottom: 3px solid var(--oro);
+}
+
+#formulario {
+  background: var(--blanco);
+  padding: 1.75rem;                 /* relleno */
+  border: 1px solid #cfd3da;        /* borde */
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(20, 33, 61, .12);
+}
+
+#formulario .form-control:focus,
+#formulario .form-select:focus {
+  border-color: var(--oro);
+  box-shadow: 0 0 0 .2rem rgba(184, 137, 47, .3);
+}
+
+/* ===== SELECTORES DE CLASE ===== */
+.logo {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 800;
+  letter-spacing: .02em;
+  color: var(--oro-claro);
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--tinta) 0%, var(--verde) 100%);
+  color: var(--blanco);
+  padding: 5rem 0;
+}
+
+.hero h1 { font-weight: 800; }
+
+.seccion { padding: 4.5rem 0; }
+.seccion-oscura { background: var(--verde); color: var(--blanco); }
+.seccion-clara { background: #f7f5f0; }
+
+.intro {
+  max-width: 60ch;
+  margin-bottom: 2rem;
+  opacity: .85;
+}
+
+/* Botón propio sobre Bootstrap */
+.btn-dorado {
+  background: var(--oro);
+  border-color: var(--oro);
+  color: var(--blanco);
+  font-weight: 500;
+}
+.btn-dorado:hover,
+.btn-dorado:focus {
+  background: var(--oro-claro);
+  border-color: var(--oro-claro);
+  color: var(--tinta);
+}
+
+/* ===== MODELO DE CAJA: el cuadro =====
+   content  = .foto (la fotografía)
+   padding  = paspartú blanco
+   border   = moldura del marco
+   margin   = separación con la pared
+   box-sizing: border-box para que el tamaño incluya relleno y borde */
+.cuadro {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 340px;
+  margin: 1rem auto;                       /* margen */
+  padding: 1rem;                           /* paspartú */
+  background: var(--blanco);
+  border: 14px solid var(--oro);           /* moldura */
+  box-shadow: 0 14px 28px rgba(0, 0, 0, .28),
+              inset 0 0 0 2px rgba(0, 0, 0, .12);
+}
+
+.cuadro-hero { max-width: 420px; padding: 1.5rem; border-width: 18px; border-color: #8a5a2b; }
+.cuadro-medidas { max-width: 320px; padding: 1.25rem; border-width: 16px; border-color: #111; }
+
+.foto {
+  height: 0;
+  padding-bottom: 75%;                     /* proporción 4:3 */
+  background-size: cover;
+}
+
+/* Fotografías de ejemplo hechas con degradados */
+.foto-1 { background: linear-gradient(180deg, #f6c56a 0%, #e98b4a 40%, #3b5b6b 41%, #1d3341 100%); }
+.foto-2 { background: linear-gradient(160deg, #f2f2f2 0%, #8c8c8c 50%, #1e1e1e 100%); }
+.foto-3 { background: radial-gradient(circle at 40% 40%, #e7c6a1 0 22%, #8b5e3c 23% 45%, #3a2a20 46%); }
+.foto-4 { background: linear-gradient(180deg, #ffcf8a 0%, #c45a3b 55%, #4a2a2f 100%); }
+.foto-5 { background: linear-gradient(180deg, #cfe8f3 0%, #7fb7d1 50%, #e9f2f5 51%, #ffffff 100%); }
+.foto-6 { background: linear-gradient(135deg, #2e7d6b 0%, #9bd1a6 50%, #f3e9a8 100%); }
+
+/* Variantes de marco (clases combinadas con .cuadro) */
+.cuadro.marco-roble   { border-color: #c9a46b; }
+.cuadro.marco-negro   { border-color: #1b1b1b; border-width: 8px; }
+.cuadro.marco-dorado  { border-color: var(--oro); border-width: 18px; border-style: ridge; }
+.cuadro.marco-nogal   { border-color: #5a3a24; }
+.cuadro.marco-blanco  { border-color: #f4f4f4; }
+.cuadro.marco-flotante{ border: 3px solid #cfd3da; padding: 1.75rem; background: #eef2f4; }
+
+/* Tarjetas de producto (extienden .card de Bootstrap) */
+.producto {
+  border: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--blanco);
+  box-shadow: 0 4px 14px rgba(20, 33, 61, .1);
+  transition: transform .2s ease;
+}
+.producto:hover { transform: translateY(-4px); }
+
+.producto .card-body { padding: .5rem 1.25rem 1rem; }
+.producto .card-footer { background: transparent; border-top: 1px solid #e3e5e9; padding: 1rem 1.25rem; }
+
+.precio {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: var(--verde);
+}
+
+/* Lista de capas del marco */
+.capas .list-group-item {
+  background: transparent;
+  color: var(--blanco);
+  border-color: rgba(255, 255, 255, .2);
+}
+
+/* Ventajas */
+.ventaja {
+  height: 100%;
+  background: var(--blanco);
+  border-left: 5px solid var(--oro);
+  padding: 1.5rem;
+  margin-bottom: .5rem;
+}
+
+/* Pie */
+.pie {
+  background: var(--tinta);
+  color: #c9cfdb;
+  padding: 2.5rem 0;
+}
+
+/* ===== SELECTORES COMPUESTOS Y PSEUDOCLASES ===== */
+.navbar .nav-link { color: #dfe3ec; }
+.navbar .nav-link:hover { color: var(--oro-claro); }
+.seccion > .container > h2::after {       /* pseudo-elemento: línea dorada */
+  content: "";
+  display: block;
+  width: 56px;
+  height: 4px;
+  background: var(--oro);
+  margin-top: .5rem;
+}
+.seccion-oscura h2::after { background: var(--oro-claro); }
+
+/* ===== DISEÑO RESPONSIVO (media queries) ===== */
+@media (max-width: 991.98px) {
+  .hero { padding: 3rem 0; text-align: center; }
+  .hero .d-flex { justify-content: center; }
+  .seccion { padding: 3rem 0; }
+}
+
+@media (max-width: 575.98px) {
+  .cuadro { border-width: 10px; padding: .75rem; }
+  #formulario { padding: 1.1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .producto { transition: none; }
+}

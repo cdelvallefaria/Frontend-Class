@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marco y Luz | Cuadros para tus fotografías</title>
+  <!-- Bootstrap 5 (CSS framework) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Tipografías -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <!-- Nuestros estilos (se cargan después de Bootstrap para poder sobrescribirlo) -->
+<link href="styles.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR (componente Bootstrap) -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top" id="barra">
+    <div class="container">
+      <a class="navbar-brand logo" href="#inicio">Marco y Luz</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#catalogo">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#medidas">Medidas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#por-que">Por qué elegirnos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="inicio" class="hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <h1 class="display-3">Tus mejores fotos merecen estar en la pared.</h1>
+          <p class="lead mt-3">Enmarcamos tus fotografías a mano con madera, vidrio antirreflejo y paspartú a medida. Envíanos la imagen y la recibes lista para colgar.</p>
+          <div class="d-flex flex-wrap gap-2 mt-4">
+            <a href="#catalogo" class="btn btn-dorado btn-lg">Ver cuadros</a>
+            <a href="#contacto" class="btn btn-outline-light btn-lg">Pedir cotización</a>
+          </div>
+        </div>
+        <div class="col-lg-6 d-flex justify-content-center">
+          <!-- Cuadro del hero: ejemplo vivo del modelo de caja -->
+          <div class="cuadro cuadro-hero">
+            <div class="foto foto-1"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- CATÁLOGO -->
+    <section id="catalogo" class="seccion">
+      <div class="container">
+        <h2>Catálogo</h2>
+        <p class="intro">Seis acabados para elegir. Todos incluyen vidrio y colgador.</p>
+
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card producto h-100">
+              <div class="cuadro marco-roble"><div class="foto foto-1"></div></div>
+              <div class="card-body">
+                <h3 class="card-title h5">Roble natural</h3>
+                <p class="card-text">Madera clara con paspartú blanco. Ideal para paisajes.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span class="precio">$45.00</span>
+                <button class="btn btn-sm btn-dorado">Agregar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card producto h-100">
+              <div class="cuadro marco-negro"><div class="foto foto-2"></div></div>
+              <div class="card-body">
+                <h3 class="card-title h5">Negro mate</h3>
+                <p class="card-text">Marco delgado y sobrio, perfecto para blanco y negro.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span class="precio">$38.00</span>
+                <button class="btn btn-sm btn-dorado">Agregar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card producto h-100">
+              <div class="cuadro marco-dorado"><div class="foto foto-3"></div></div>
+              <div class="card-body">
+                <h3 class="card-title h5">Dorado clásico</h3>
+                <p class="card-text">Moldura ancha con relieve para retratos familiares.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span class="precio">$72.00</span>
+                <button class="btn btn-sm btn-dorado">Agregar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card producto h-100">
+              <div class="cuadro marco-nogal"><div class="foto foto-4"></div></div>
+              <div class="card-body">
+                <h3 class="card-title h5">Nogal oscuro</h3>
+                <p class="card-text">Madera profunda que resalta los colores cálidos.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span class="precio">$58.00</span>
+                <button class="btn btn-sm btn-dorado">Agregar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card producto h-100">
+              <div class="cuadro marco-blanco"><div class="foto foto-5"></div></div>
+              <div class="card-body">
+                <h3 class="card-title h5">Blanco nórdico</h3>
+                <p class="card-text">Aspecto limpio y luminoso para espacios pequeños.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span class="precio">$40.00</span>
+                <button class="btn btn-sm btn-dorado">Agregar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card producto h-100">
+              <div class="cuadro marco-flotante"><div class="foto foto-6"></div></div>
+              <div class="card-body">
+                <h3 class="card-title h5">Flotante</h3>
+                <p class="card-text">Tu foto parece flotar entre dos vidrios. Estilo galería.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <span class="precio">$65.00</span>
+                <button class="btn btn-sm btn-dorado">Agregar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEDIDAS (explica el modelo de caja con el propio marco) -->
+    <section id="medidas" class="seccion seccion-oscura">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5 d-flex justify-content-center">
+            <div class="cuadro cuadro-medidas">
+              <div class="foto foto-2"></div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <h2>Un marco también es una caja</h2>
+            <p class="intro">Así se arma cada cuadro, de afuera hacia adentro:</p>
+            <ul class="list-group list-group-flush capas">
+              <li class="list-group-item"><strong>Margen:</strong> el espacio libre que lo separa de la pared y de otros cuadros.</li>
+              <li class="list-group-item"><strong>Borde:</strong> la moldura de madera que protege la imagen.</li>
+              <li class="list-group-item"><strong>Relleno:</strong> el paspartú blanco que deja respirar la foto.</li>
+              <li class="list-group-item"><strong>Contenido:</strong> tu fotografía impresa en papel de archivo.</li>
+            </ul>
+            <div class="mt-4 d-flex flex-wrap gap-2">
+              <span class="badge text-bg-light">13 × 18 cm</span>
+              <span class="badge text-bg-light">20 × 30 cm</span>
+              <span class="badge text-bg-light">30 × 40 cm</span>
+              <span class="badge text-bg-light">50 × 70 cm</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUÉ ELEGIRNOS -->
+    <section id="por-que" class="seccion">
+      <div class="container">
+        <h2>Por qué elegirnos</h2>
+        <div class="row g-4 mt-1">
+          <div class="col-md-4">
+            <div class="ventaja">
+              <h3 class="h5">Hecho a mano</h3>
+              <p>Cada marco se corta, lija y arma en nuestro taller de Bayamón.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="ventaja">
+              <h3 class="h5">Vidrio antirreflejo</h3>
+              <p>Ves la foto, no la ventana que tienes enfrente.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="ventaja">
+              <h3 class="h5">Entrega en 5 días</h3>
+              <p>Empacado con esquineros para que llegue sin un rasguño.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO (formulario Bootstrap) -->
+    <section id="contacto" class="seccion seccion-clara">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7">
+            <h2>Pide tu cotización</h2>
+            <p class="intro">Cuéntanos qué foto quieres enmarcar y te respondemos hoy.</p>
+            <form id="formulario" class="row g-3" novalidate>
+              <div class="col-md-6">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="nombre" required>
+              </div>
+              <div class="col-md-6">
+                <label for="correo" class="form-label">Correo</label>
+                <input type="email" class="form-control" id="correo" required>
+              </div>
+              <div class="col-md-6">
+                <label for="medida" class="form-label">Medida</label>
+                <select id="medida" class="form-select">
+                  <option>13 × 18 cm</option>
+                  <option>20 × 30 cm</option>
+                  <option>30 × 40 cm</option>
+                  <option>50 × 70 cm</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label for="marco" class="form-label">Marco</label>
+                <select id="marco" class="form-select">
+                  <option>Roble natural</option>
+                  <option>Negro mate</option>
+                  <option>Dorado clásico</option>
+                  <option>Nogal oscuro</option>
+                  <option>Blanco nórdico</option>
+                  <option>Flotante</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea id="mensaje" class="form-control" rows="3"></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-dorado btn-lg">Enviar solicitud</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie text-center">
+    <div class="container">
+      <p class="mb-1 logo">Marco y Luz</p>
+      <p class="mb-0 small">Bayamón, Puerto Rico · hola@marcoyluz.example</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (necesario para el menú móvil) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
