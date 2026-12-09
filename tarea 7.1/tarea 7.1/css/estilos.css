@@ -1,0 +1,41 @@
+/* ===== Estilos personalizados de La Casona del Sabor ===== */
+/* Variables: facilitan cambiar la identidad visual en un solo lugar */
+:root { --vino: #7b2d26; --naranja: #d9822b; --crema: #fbf3e4; --texto: #2b1d16; }
+
+body { font-family: Georgia, "Times New Roman", serif; color: var(--texto); background: #fffdf8; }
+.contenido { padding-top: 72px; }               /* espacio para la barra fija */
+.bg-casona { background-color: var(--vino); }
+.bg-crema { background-color: var(--crema); }
+.marca { font-weight: bold; letter-spacing: .5px; }
+.precio { color: var(--vino); font-weight: bold; }
+
+.btn-casona { background: var(--naranja); color: #fff; border: 0; }
+.btn-casona:hover { background: var(--vino); color: #fff; }
+
+.titulo-pagina { background: linear-gradient(120deg, var(--vino), var(--naranja)); color: #fff; padding: 3rem 0; text-align: center; }
+
+/* ----- Tarjetas de platos (hover resaltado con JS) ----- */
+.plato { cursor: pointer; transition: transform .25s, box-shadow .25s, border-color .25s; border: 2px solid transparent; }
+.plato.resaltado { transform: translateY(-6px) scale(1.03); box-shadow: 0 10px 24px rgba(123,45,38,.35); border-color: var(--naranja); }
+.enlace-cat { color: var(--texto); transition: transform .2s; }
+.enlace-cat:hover { transform: translateY(-4px); color: var(--vino); }
+
+/* ----- Carrusel ----- */
+.carrusel { position: relative; overflow: hidden; max-height: 480px; background: #000; }
+.diapositiva { display: none; margin: 0; position: relative; }
+.diapositiva.activa { display: block; animation: aparecer .8s; }
+.diapositiva img { width: 100%; height: 480px; object-fit: cover; }
+.diapositiva figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 1rem; background: rgba(0,0,0,.45); color: #fff; font-size: 1.4rem; text-align: center; }
+.flecha { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,.4); color: #fff; border: 0; font-size: 1.8rem; padding: .4rem .9rem; }
+.flecha.izq { left: 8px; } .flecha.der { right: 8px; }
+.puntos { position: absolute; bottom: 60px; width: 100%; text-align: center; }
+.punto { width: 12px; height: 12px; border-radius: 50%; border: 0; margin: 0 4px; background: rgba(255,255,255,.5); }
+.punto.activo { background: var(--naranja); }
+@keyframes aparecer { from { opacity: .2; } to { opacity: 1; } }
+
+/* ----- Diseño responsivo (móvil, tableta, escritorio) ----- */
+@media (max-width: 768px) {
+  .diapositiva img { height: 300px; }
+  .diapositiva figcaption { font-size: 1rem; }
+  .titulo-pagina { padding: 2rem 0; }
+}
